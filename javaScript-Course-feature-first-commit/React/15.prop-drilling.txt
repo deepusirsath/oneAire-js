@@ -1,0 +1,17 @@
+Prop Drilling-
+
+
+- Prop drilling in React is the process of passing data from a parent component to a deeply nested child component through multiple intermediate components. 
+
+- Each intermediate component must pass the data down, even if they don't use it, just to ensure the child components receive it.
+
+
+
+Issues with Prop Drilling
+
+- Code Maintainability
+
+- Unnecessary Re-Renders
+
+- Scalability
+

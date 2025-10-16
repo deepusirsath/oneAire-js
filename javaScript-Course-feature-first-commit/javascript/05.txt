@@ -1,0 +1,21 @@
+Very Important Array Methods
+
+Foreach method
+
+Map method
+
+Filter
+
+Reduce
+
+Sort
+
+Find
+
+Every
+
+Some
+
+Fill method
+
+Splice method

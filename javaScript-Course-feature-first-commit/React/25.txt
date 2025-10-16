@@ -1,0 +1,23 @@
+// componentDidMount 
+
+1) constructor call
+
+2) render call
+
+3) componentDidMount call
+
+
+use - for api calling , hide show opertaion, opertaion that depend on html
+
+componentDidMount tab chlta h jb hmara html compoenent ready ho jata h 
+
+
+compoenentDidUpdate- 
+and compoenentDidUpdate tab chlta h jb hamre state ya koi prop update ho chuke hote hai
+
+
+// shouldComponentUpdate - ye hmse question puchta hai ki compoenet ki update krna h ya nhi krna h
+
+// or hm isko codition se manage kr skte h ki kb component update krna h or kb nhi
+
+// compoenentWillUnmount - jb b hamara compoenent dom se remove hoga tb hamara compoenentWillUnmount call hoga

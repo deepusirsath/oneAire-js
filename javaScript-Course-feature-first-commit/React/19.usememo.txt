@@ -1,0 +1,7 @@
+use memo - react component ki performance ko inhance krta hai
+
+jis trh hm class compoenet me pure componet use krte h re rendering ko rokne k liye 
+usi trh hm functional component me useMemo ko use krte h rerendering ko rokne k liye
+
+
+useMemo ka use krke unwanted call ko hmm rok skte h

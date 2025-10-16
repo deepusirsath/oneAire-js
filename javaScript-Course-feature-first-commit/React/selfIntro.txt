@@ -1,0 +1,17 @@
+My name is Deepali Sirsath. I completed my engineering in 2020 from the Computer Science and Engineering (CSE) branch. Currently,
+ I am pursuing an M.Tech in the CSE branch at Saghvi Institute of Management and Science.
+
+Now, coming to my work experience: I have 4 years of experience as a Frontend Developer.
+My expertise lies in HTML, CSS, JavaScript, React.js, and Next.js.
+
+I've worked in both product-based and service-based companies, gaining diverse experience.
+
+In my first organization, I contributed to Ebotify, a chatbot platform with features like dashboards, live chat, 
+and chatbot configuration. I used technologies like Next.js, React.js, TypeScript, and Material-UI
+and also mentored junior developers.
+
+In my second organization, I focused on admin panel development, handling API integration,
+authentication, bug fixes, and new module implementation. 
+I collaborated with backend teams and UI/UX designers to ensure a smooth user experience.
+
+Outside of work, I enjoy photography and traveling.

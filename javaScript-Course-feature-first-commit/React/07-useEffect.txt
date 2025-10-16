@@ -1,0 +1,21 @@
+- Lifecycle Methods with Hooks
+
+For functional components, React hooks can be used to manage lifecycle events:
+
+useEffect()
+
+- Combines the functionality of componentDidMount, componentDidUpdate, and componentWillUnmount.
+
+- The function passed to useEffect runs after the render.
+
+- Cleanup can be done by returning a function from the effect.
+
+
+useEffect(() => {
+  // Side-effect code (e.g., fetch data)
+  
+  return () => {
+    // Cleanup code (e.g., cancel subscriptions)
+  };
+}, [dependencies]); // Only re-run if dependencies change
+

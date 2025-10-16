@@ -1,0 +1,35 @@
+package.json
+
+- Purpose:
+
+package.json is a manifest file that contains metadata about the project and lists the dependencies required by the project.
+
+- Contents:
+
+Project metadata: Includes project name, version, description, author, license, etc.
+
+Dependencies: Lists the packages (and their versions) that the project depends on.
+             These can be direct dependencies (required directly by your project) or development dependencies (needed for development or testing).
+
+
+Usage:
+
+Developers manually update package.json to add new dependencies, update existing ones, or change project metadata.
+
+It's used by package managers (like npm or Yarn) to install dependencies listed in the file.
+
+Example:
+
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "description": "My project description",
+  "dependencies": {
+    "react": "^17.0.2",
+    "express": "^4.17.1"
+  },
+  "devDependencies": {
+    "babel": "^7.15.4",
+    "jest": "^27.0.6"
+  }
+}

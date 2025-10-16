@@ -1,0 +1,5 @@
+useRef - basically hook hota h and usko only functional component me use kr skte hai
+
+dom maipulation k use krte hai
+
+jese hm message ko forward krte h usi trh se hm ref ko b forward kr skte h

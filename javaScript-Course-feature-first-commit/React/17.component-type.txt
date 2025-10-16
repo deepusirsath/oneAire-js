@@ -1,0 +1,13 @@
+controlled component - react me jb hm input field ko state k through control krte h to use controlled component kahte
+
+unconrolled component - jo ki direclty dom k through handle hote h. and ye with the help of ref possible h react me
+
+higher oreder compoenent - ek compoenent jb ek compoenet ko as prop leta ho or   component hi as a output retrun krta ho
+                             to wo hoc hota h
+ 
+webpack - react ki file ko ek bundle bna k rkhta h
+
+babel - browser morden es6 ki feature ko nhi smjhta h to babel us modern code ko convert krta h browser understand language me
+
+webpack and bable automatically install ho jate h react ka project bnate time hi
+

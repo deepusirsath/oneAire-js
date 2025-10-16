@@ -1,0 +1,25 @@
+// what are  the feature of react
+
+// Feature of react
+
+- JSX (JavaScript XML)
+
+- Virtual DOM
+
+- Component-Based Architecture
+
+- One-Way Data Binding
+
+- State Management
+
+- Lifecycle Methods
+
+- Hooks
+
+- Context API
+
+- Performance Optimization
+
+- Strong Community and Ecosystem
+
+

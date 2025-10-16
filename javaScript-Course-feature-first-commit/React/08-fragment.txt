@@ -1,0 +1,25 @@
+What is Fragment in react ?
+
+- Fragment is a special component that allows you to group a
+  list of children elements without adding extra nodes to the DOM. 
+
+const MyComponent = () => (
+  <>
+    <h1>Title</h1>
+    <p>Description</p>
+  </>
+);
+
+
+
+- Full Syntax
+- You can also use the full React.Fragment syntax, which can be useful if you need to add keys to the fragment:
+
+import React from 'react';
+
+const MyComponent = () => (
+  <React.Fragment>
+    <h1>Title</h1>
+    <p>Description</p>
+  </React.Fragment>
+);

@@ -1,0 +1,38 @@
+what is DOM ?
+
+- Document Object Model.
+ 
+- The DOM represents a web page as a tree structure where each node is an object representing a part of the document.
+
+- Nodes can be elements, text, or comments.
+
+- example
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Hello, World!</h1>
+    <p>This is a paragraph.</p>
+  </body>
+</html>
+
+- This would be represented in the DOM as a tree structure with nodes for the html, head, title, body, h1, and p elements, as well as text nodes for the content inside these elements.
+
+// how can we access the DOM
+
+- by using JavaScript Methods
+
+1. document.getElementById()
+2. document.getElementClassName()
+3. document.getElementTagName()
+
+
+// Event Handling:
+
+document.getElementById('myButton').addEventListener('click', function() {
+  alert('Button was clicked!');
+});
+

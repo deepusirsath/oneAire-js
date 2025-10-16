@@ -1,0 +1,25 @@
+useEffect
+
+
+- ye use hota h as a life cycle method
+
+- jb b hamara compoenet bnega tb ye call hoga
+- state update hogi tb call hoga
+- prop update hoge tb call hoga
+
+
+lekin hmko isko manage krna hoga like 
+
+- compoenet bnega tb ye call hoga ki nhi hoga
+- state update hogi tb call hoga ki nhi hoga
+- prop update hoge tb call hoga ki nhi hoga
+
+
+ye all in one package hota h life cycle method ka
+
+
+useEffect(()=>{}) - dependancy [] pass nhi krge to hr updatation p chalega or page re-render hoga
+
+useEffect(()=>{},[]) - ye kisi p state ya prop k update pr nhi chalega
+
+useEffect(()=>{},[count]) - ye count k update hone p re-render ho jaega

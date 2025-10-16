@@ -1,0 +1,15 @@
+What us useMemo ?
+
+
+- useMemo is a hook that allows you to memoize expensive calculations and avoid re-computations on every render.
+
+- By using useMemo, you can optimize performance.
+
+- The React useMemo Hook returns a memoized value.
+
+
+
+
+const memoizedValue = useMemo(() => computeExpensiveValue(a, b), [a, b]);
+
+

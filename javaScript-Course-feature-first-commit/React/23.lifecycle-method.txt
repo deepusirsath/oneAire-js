@@ -1,0 +1,9 @@
+lifecycle method- 
+
+compoenentDidMount - when component is loaded.
+
+compoenentDidUpdate - when componet is updated with state and props
+
+compoenent willUnmount - when compoenent is removed
+
+

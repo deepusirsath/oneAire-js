@@ -1,0 +1,15 @@
+constructor - lifecycle method
+
+what is constructor ?
+
+// jese hi class ko call krte h constructor apne aap call ho jata h
+
+// isliye ye hamara phle life cyle mthod bhi hota hai
+
+// super()- parent class ko call krne k liye use krte hai
+
+// render() method - // class component k jitna b hm html likhte h wo render method k andr hi likha jata hai
+
+or jb b hm kuch change krte h html me to render method fir se re render ho jata h
+
+// jb b hmara compoenet call hota h render method run ho jati h

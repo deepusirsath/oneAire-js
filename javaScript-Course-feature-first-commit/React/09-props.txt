@@ -1,0 +1,8 @@
+what is props ?
+
+- props are a way of passing data from parent components to child components.
+
+
+
+
+

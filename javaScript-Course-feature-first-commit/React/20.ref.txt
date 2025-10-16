@@ -1,0 +1,11 @@
+ref - hm isko class component me use krte h
+
+ref me dom ko maipulate krne ki power hoti hai
+
+jabrjasti kisi element ko hide or show kr skta hai
+
+colors wgera chnagr kr skta hai
+
+ref ko jb emergency ko kuch to hi use krna chahiye.. qki react dom ko direct manipulate krne ki permission nhi deta hai
+
+form k andr hm use kr skte hai

@@ -1,0 +1,14 @@
+pure component - component ki re- rendering ko rokta h
+
+- pure component class componet k andr ki lgta h functional component me hm memo use krte h
+
+
+- example - suppose hm button k click pr same name hi update krwa rhe h to hamara component bar bar re render hoga us chij ko rokne
+            k liye hm pure component ko use krege
+
+            pure compoenet yh check krege ki jo phle state k andr variable tha wo same h ya alg alg 
+            - agr same hoga to compoenet re render nhi hoga,
+            - or alg different hoga to compoenet re render hoga
+
+
+ 

@@ -1,0 +1,4 @@
+forwarfRef - ref ka hi advance version hota hai
+
+
+ek component se dusre compoent me use ref ko use krne k liye hm forward ref ka use krte h  

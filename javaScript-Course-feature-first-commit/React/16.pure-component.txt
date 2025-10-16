@@ -1,0 +1,3 @@
+Pure component
+
+- Pure Component is similar to Component but it skips re-renders for same props and state. 

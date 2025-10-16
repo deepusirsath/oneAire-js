@@ -1,0 +1,5 @@
+what is jsx ?
+
+- JavaScript xml
+- JSX allows you to write HTML tags inside JavaScript code. 
+- makes the code more readable and easier to understand.

@@ -1,0 +1,41 @@
+Components of the Event Loop -
+
+Call Stack:
+
+The call stack is where JavaScript keeps track of function calls. 
+When a function is invoked, it's pushed onto the stack, and when the function returns, it's popped off the stack.
+
+Web APIs:
+
+These are provided by the browser (or Node.js) and handle tasks asynchronously, 
+such as setTimeout, XMLHttpRequest, or DOM events.
+
+Callback Queue (or Task Queue):
+
+When an asynchronous operation is completed, its callback function is moved to the callback queue, waiting to be executed.
+
+Event Loop:  
+
+The event loop constantly checks the call stack to see if it's empty. 
+If the call stack is empty, the event loop will take the first callback from the callback queue and push it onto the call stack, 
+effectively executing it.
+
+
+
+How It Works 
+
+Execution Phase:
+
+JavaScript starts executing from the global context, pushing functions onto the call stack.
+
+Asynchronous Operations:
+
+When an asynchronous operation is encountered (like an AJAX call or a setTimeout), JavaScript hands it off to the Web APIs.
+
+Callback Queue:
+
+Once the Web API completes the operation, it pushes the corresponding callback function into the callback queue.
+
+Event Loop:
+
+The event loop checks if the call stack is empty. If it is, it takes the first callback from the queue and pushes it onto the call stack, allowing it to be executed.

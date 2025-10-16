@@ -1,0 +1,52 @@
+- Synthetic Events
+
+Synthetic events in React are cross-browser wrappers around the browser’s original event.
+
+Syntax:
+
+e.preventDefault()       // prevents all the default behavior by the browser.
+e.stopPropagation()   // prevents the call to the parent component whenever a child component gets called.
+
+
+
+import React from 'react';
+
+function MyComponent() {
+  const handleClick = (event) => {
+    // Synthetic Event object
+    console.log(event);
+    console.log(event.type); // "click"
+    console.log(event.target); // element that was clicked
+
+    // Prevent default behavior
+    event.preventDefault();
+  };
+
+  return (
+    <button onClick={handleClick}>
+      Click me
+    </button>
+  );
+}
+
+export default MyComponent;
+
+
+Synthetic Event के प्रकार
+React कई प्रकार के Synthetic Events को सपोर्ट करता है:
+
+Clipboard Events: onCopy, onCut, onPaste
+
+Form Events: onChange, onInput, onSubmit
+
+Keyboard Events: onKeyDown, onKeyPress, onKeyUp
+
+Mouse Events: onClick, onDoubleClick, onMouseDown, onMouseEnter, onMouseLeave, onMouseMove, onMouseOut, onMouseOver, onMouseUp
+
+Focus Events: onFocus, onBlur
+
+Touch Events: onTouchCancel, onTouchEnd, onTouchMove, onTouchStart
+
+UI Events: 
+
+Wheel Events: onWheel
